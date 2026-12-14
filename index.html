@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="HTML, CSS жана JavaScript боюнча программалоо справочниги">
+  <title>CODE — Programming Reference</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <header class="header">
+    <a href="#" class="logo">
+      <span class="logo-icon">&lt;/&gt;</span>
+      CODE<span class="logo-dot">.</span>
+    </a>
+
+    <div class="header-right">
+      <span class="header-label">PROGRAMMING REFERENCE</span>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <span class="eyebrow">DEVELOPER TOOLKIT</span>
+      <h1>Код дүйнөсүнө<br><span>жол көрсөткүч.</span></h1>
+      <p>HTML, CSS жана JavaScript боюнча керектүү тегдерди, касиеттерди жана командаларды бир жерден тап.</p>
+
+      <div class="search-box">
+        <span class="search-icon">⌕</span>
+        <input type="search" id="q" placeholder="Тег, касиет же команда издөө...">
+        <span class="search-shortcut">SEARCH</span>
+      </div>
+    </section>
+
+    <section class="section-heading">
+      <div>
+        <span class="eyebrow">REFERENCE LIBRARY</span>
+        <h2>Бөлүмдөр</h2>
+      </div>
+      <span class="section-count">03 MODULES</span>
+    </section>
+
+    <nav class="cards" id="cards">
+      <a class="card html-card" href="#html-0">
+        <span class="card-number">01 / MARKUP</span>
+        <div class="card-symbol">&lt;/&gt;</div>
+        <h3>HTML</h3>
+        <p>Веб-барактын түзүлүшү жана элементтери.</p>
+        <span class="card-bottom">Тегдерди көрүү <b>↗</b></span>
+      </a>
+
+      <a class="card css-card" href="#css-0">
+        <span class="card-number">02 / STYLING</span>
+        <div class="card-symbol">#</div>
+        <h3>CSS</h3>
+        <p>Дизайн, түстөр, өлчөмдөр жана жайгашуу.</p>
+        <span class="card-bottom">Касиеттерди көрүү <b>↗</b></span>
+      </a>
+
+      <a class="card js-card" href="#js-0">
+        <span class="card-number">03 / LOGIC</span>
+        <div class="card-symbol">JS</div>
+        <h3>JavaScript</h3>
+        <p>Логика, функциялар жана интерактивдүүлүк.</p>
+        <span class="card-bottom">Командаларды көрүү <b>↗</b></span>
+      </a>
+    </nav>
+
+    <section class="content-section">
+      <aside class="sidebar">
+        <div class="sidebar-top">
+          <span class="eyebrow">CATEGORIES</span>
+          <button id="homeBtn" class="home-btn">← Башкы бет</button>
+        </div>
+        <nav id="menu" class="category-menu"></nav>
+      </aside>
+
+      <div class="main-content" id="main">
+        <div class="empty-state">
+          <span>⌘</span>
+          <h2>Бөлүмдү танда</h2>
+          <p>HTML, CSS же JavaScript карточкасын бас.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span>CODE. — PROGRAMMING REFERENCE</span>
+      <span>BUILT FOR DEVELOPERS © 2026</span>
+    </footer>
+  </main>
+
+  <script src="./aseka.js"></script>
+</body>
+</html>
